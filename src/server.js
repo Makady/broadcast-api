@@ -1,3 +1,5 @@
+// Broadcast Equipment Management API
+
 import express from "express";
 import { router } from "./routes/equipmentRoute.js";
 const app = express();
